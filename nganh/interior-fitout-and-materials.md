@@ -1,0 +1,40 @@
+# Thi công nội thất, cửa nhôm kính, vật liệu xây dựng: việc AI hỗ trợ được và kỹ năng tương ứng
+
+Trang này liệt kê 20 việc lặp lại của ngành mà AI hỗ trợ được, xếp từ việc đáng làm trước. Cột cuối là kỹ năng anh chị tải về để làm việc đó.
+
+| Việc | Anh chị đưa gì | Anh chị nhận lại gì | Làm thường xuyên | Kỹ năng dùng |
+|---|---|---|---|---|
+| Lập báo giá nội thất theo từng hạng mục, vật liệu, quy cách, tách sản xuất và lắp đặt | Số đo, bản vẽ tay, bảng đơn giá | Bảng báo giá có công thức và phần không bao gồm | hằng ngày | [Báo giá từ bảng giá riêng](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/quotation-from-price-list) |
+| Chuyển ảnh sổ nợ và phiếu giao hàng thành sổ công nợ theo từng thợ, từng công trình | Ảnh sổ, phiếu | Bảng nợ, tuổi nợ, khoản quá hạn | hằng ngày | [Công nợ: sổ, đối chiếu, tin nhắc](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/receivables-and-payment-reminder) |
+| Chốt với khách phiếu duyệt màu, mã ván, chiều mở cửa, phụ kiện trước khi cắt | Đoạn chat, ảnh mẫu | Phiếu duyệt có chỗ xác nhận | hằng tuần | [Hợp đồng, bản xác nhận đơn hàng, biên bản](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/contract-and-order-confirmation) |
+| Tính số gạch, sơn, tấm lợp theo diện tích khách đưa và quy ra thùng, bao | Kích thước, quy cách đóng gói, hao hụt | Số lượng cần mua và báo giá nhanh | hằng ngày | [Tính nhanh vật liệu, định lượng theo công thức](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/material-quantity-calculator) |
+| Đọc đơn đặt vật liệu gửi bằng tin nhắn lộn xộn thành phiếu giao hàng | Tin nhắn, ghi âm đã chuyển chữ | Phiếu giao đúng tên hàng, đơn vị, địa chỉ | hằng ngày | [Phiếu tiếp nhận, phiếu giao việc, phiếu xác nhận từ lời khách](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/intake-and-work-order) |
+| Viết bảng giải thích khác biệt vật liệu khi khách chê đắt hoặc so với nơi khác | Hai báo giá, quy cách vật liệu | Bảng so đúng cùng quy cách và tin trả lời | hằng tuần | [Giải thích và so sánh cho khách bằng lời dễ hiểu](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/plain-explanation-and-comparison) |
+| Cập nhật bảng giá bán khi nhà cung cấp đổi giá | Bảng giá mới của nhà cung cấp, mức lãi | Bảng giá bán mới, mã đổi nhiều | hằng tuần | [Giá vốn, giá bán, lãi lỗ](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/cost-price-and-profit) |
+| Soạn tin nhắc nợ theo mức trước hạn, quá hạn, quá hạn lâu | Số nợ, hạn, quan hệ | Tin nhắc lịch sự từng mức | hằng tuần | [Công nợ: sổ, đối chiếu, tin nhắc](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/receivables-and-payment-reminder) |
+| Theo dõi lãi từng đơn so với báo giá ban đầu | Báo giá, chi phí thực | Bảng chênh lệch và khoản gây lỗ | hằng tuần | [Giá vốn, giá bán, lãi lỗ](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/cost-price-and-profit) |
+| Lập biên bản đối chiếu công nợ cuối tháng cho từng khách | Sổ công nợ, chứng từ đã trả | Biên bản từng khách để ký | hằng tháng | [Công nợ: sổ, đối chiếu, tin nhắc](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/receivables-and-payment-reminder) |
+| Đổi số đo cửa thành danh sách thanh nhôm, kính, phụ kiện theo công thức trừ kích thước của xưởng | Số đo từng ô, công thức của hệ nhôm đang dùng | Bảng cắt và phụ kiện | hằng ngày | [Tính nhanh vật liệu, định lượng theo công thức](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/material-quantity-calculator) (AI làm được một phần) |
+| Dò lỗi cộng kích thước trên bản ghi số đo trước khi sản xuất | Ảnh bản đo, bản vẽ | Danh sách chỗ không khớp | hằng ngày | [Đối soát hai nguồn số liệu](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/reconcile-two-data-sources) (AI làm được một phần) |
+| Lập lịch khảo sát, sản xuất, lắp đặt và nhắc khách chuẩn bị mặt bằng | Danh sách đơn, ngày hẹn | Lịch tuần và tin nhắc | hằng tuần | [Lịch trình, kế hoạch, tiến độ](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/schedule-and-progress-plan) |
+| Viết mô tả công trình đã làm để đăng fanpage và gửi khách mới | Ảnh, vật liệu, kích thước | Bài đăng, album có chú thích | hằng tuần | [Bài đăng và lịch nội dung](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/social-post-and-content-calendar) |
+| Đề ra hạn mức và thời hạn nợ cho từng nhóm thợ từ lịch sử trả | Sổ nợ nhiều tháng | Bảng phân nhóm và hạn mức gợi ý | hằng tháng | [Công nợ: sổ, đối chiếu, tin nhắc](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/receivables-and-payment-reminder) |
+| Kiểm kê hàng tồn bán chậm và đề xuất nhập lại | Bảng tồn, bảng bán | Danh sách nhập thêm, xả hàng | hằng tháng | [Tồn kho, hạn dùng, đặt hàng](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/inventory-and-reorder) |
+| Tổng hợp danh sách cắt ván và tính số tấm cần mua sơ bộ | Bản kích thước chi tiết | Bảng theo loại ván, tổng diện tích, chỗ nghi sai | hằng tuần | [Tính nhanh vật liệu, định lượng theo công thức](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/material-quantity-calculator) (AI làm được một phần) |
+| Xếp chuyến giao vật liệu trong ngày theo địa chỉ và tải xe | Đơn trong ngày, xe, địa chỉ | Thứ tự giao và bảng cho tài xế | hằng ngày | [Lịch trình, kế hoạch, tiến độ](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/schedule-and-progress-plan) (AI làm được một phần) |
+| Dựng ảnh phối cảnh ý tưởng từ ảnh phòng hiện trạng để khách chọn kiểu | Ảnh phòng, ảnh mẫu thích | Ảnh ý tưởng có ghi chú không phải bản thi công | hằng tuần | [Ảnh, mẫu thiết kế, tóm tắt yêu cầu thiết kế](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/design-brief-and-image-request) (AI làm được một phần) |
+| Lập phiếu bảo hành và hướng dẫn sử dụng, vệ sinh sản phẩm đã lắp | Vật liệu, phụ kiện, chính sách bảo hành | Phiếu một trang | theo vụ việc | [Hợp đồng, bản xác nhận đơn hàng, biên bản](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/contract-and-order-confirmation) |
+
+## Năm kỹ năng nên tải trước cho ngành này
+
+- [Công nợ: sổ, đối chiếu, tin nhắc](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/receivables-and-payment-reminder): [tải tệp nén](https://github.com/Covandieuhanh/ai-skills-for-business-owners/raw/main/tai-ve/receivables-and-payment-reminder.zip)
+- [Tính nhanh vật liệu, định lượng theo công thức](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/material-quantity-calculator): [tải tệp nén](https://github.com/Covandieuhanh/ai-skills-for-business-owners/raw/main/tai-ve/material-quantity-calculator.zip)
+- [Hợp đồng, bản xác nhận đơn hàng, biên bản](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/contract-and-order-confirmation): [tải tệp nén](https://github.com/Covandieuhanh/ai-skills-for-business-owners/raw/main/tai-ve/contract-and-order-confirmation.zip)
+- [Giá vốn, giá bán, lãi lỗ](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/cost-price-and-profit): [tải tệp nén](https://github.com/Covandieuhanh/ai-skills-for-business-owners/raw/main/tai-ve/cost-price-and-profit.zip)
+- [Lịch trình, kế hoạch, tiến độ](https://github.com/Covandieuhanh/ai-skills-for-business-owners/tree/main/skills/schedule-and-progress-plan): [tải tệp nén](https://github.com/Covandieuhanh/ai-skills-for-business-owners/raw/main/tai-ve/schedule-and-progress-plan.zip)
+
+## Lưu ý
+
+- Danh sách việc lập từ nghiên cứu ngày 24/12/2026; thứ tự là ước lượng, chưa đo trên cơ sở thật.
+- Kết quả của AI là bản nháp, anh chị kiểm lại trước khi dùng.
+- Cách cài kỹ năng: [hướng dẫn cài đặt](../HUONG-DAN-CAI-DAT.md).
